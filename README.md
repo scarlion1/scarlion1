@@ -1,5 +1,8 @@
-## Hi there 👋
+## Finally, someone who understands me!
 
+<img width="408" height="310" alt="Problematic" src="https://github.com/user-attachments/assets/dccc56be-37d7-42de-b961-580884d20b40" />
+
+Whoops 😅  Broke my own streak making fun of myself 🤪
 <!--
 **scarlion1/scarlion1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
